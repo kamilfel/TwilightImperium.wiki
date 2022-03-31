@@ -1,0 +1,1 @@
+Podstawowe komendy gita, które mogą się przydać:
