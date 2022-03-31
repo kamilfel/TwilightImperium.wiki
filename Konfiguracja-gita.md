@@ -12,3 +12,4 @@ Git i GitHub to nie to samo. Git to narzędzie służące do pracy z repozytoriu
 * najłatwiej za pomocą komendy `git clone https://github.com/kamilfel/TwilightImperium.git`
 
 Jeśli ktoś sprawdzi z was ten proces to niech da znać czy działa. Mogłem pominąć jakiś krok.
+[Jak używać Gita](https://github.com/kamilfel/TwilightImperium/wiki/Jak-u%C5%BCywa%C4%87-gita)
