@@ -5,6 +5,10 @@ Git i GitHub to nie to samo. Git to narzędzie służące do pracy z repozytoriu
 * git config --global user.email <twój_email>
 * git config --global user.name <najlepiej imię ale może być cokolwiek>
 4. Wejdź do katalogu, do którego chcesz pobrać repozytorium:
-* cd - tą komendą porusza się w plikach, np. `cd D:\TwilightImperium` lub `cd ../` (o jeden folder w górę)
-* mkdir - komenda do tworzenia katalogów
-* rm - komenda do usuwania plików (aby usunąć cały katalog użyj rm -r)
+* `cd` - tą komendą porusza się w plikach, np. `cd /d/TwilightImperium` (w Linuxie używa się innego slasha i inaczej zapisuje się partycje) lub `cd ../` (o jeden folder w górę)
+* `mkdir` - komenda do tworzenia katalogów
+* `rm` - komenda do usuwania plików (aby usunąć cały katalog użyj rm -r)
+5. Pobierz repozytorium 
+* najłatwiej za pomocą komendy `git clone https://github.com/kamilfel/TwilightImperium.git`
+
+Jeśli ktoś sprawdzi z was ten proces to niech da znać czy działa. Mogłem pominąć jakiś krok.
